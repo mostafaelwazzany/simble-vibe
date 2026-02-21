@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180" role="img" aria-label="Simple Vibe">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e1a12" />
+      <stop offset="100%" stop-color="#4a2718" />
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7931e" />
+      <stop offset="100%" stop-color="#ffd12e" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="596" height="176" rx="88" fill="url(#g1)"/>
+  <path d="M54 120c65 55 188 40 286 10 25-8 67-14 106-8-24-13-53-17-76-14-45 6-68 16-113 8-19-3-49-10-62-22-3 18 10 28 27 35-64 17-122 14-168-29z" fill="#ff9f1a" opacity="0.95"/>
+  <path d="M45 112c62 53 176 32 260 5 26-9 82-17 136-8-30-18-70-22-99-16-38 8-73 17-116 9-26-5-60-15-73-27-3 16 7 28 26 37-58 15-102 10-134-21z" fill="#ffd12e" opacity="0.95"/>
+  <g fill="#fff" font-family="Tajawal, Arial, sans-serif" font-weight="800">
+    <text x="76" y="98" font-size="96" letter-spacing="2">S</text>
+    <text x="136" y="98" font-size="96" fill="url(#g2)">I</text>
+    <text x="168" y="98" font-size="96">MPLE</text>
+    <text x="370" y="146" font-size="70" fill="url(#g2)">VIBE</text>
+  </g>
+</svg>

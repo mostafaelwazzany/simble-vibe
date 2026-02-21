@@ -1,0 +1,67 @@
+﻿<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | Simple Vibe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="auth">
+  <div class="bg-shape bg-shape-1"></div>
+  <div class="bg-shape bg-shape-2"></div>
+
+  <header class="site-header container">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Simple Vibe" class="brand-logo" />
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="primary-nav" class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="marketplace.html">Marketplace</a>
+      <a href="login.html">Login</a>
+      <a href="register.html" class="active">Sign Up</a>
+    </nav>
+  </header>
+
+  <main class="container auth-wrap reveal">
+    <section class="panel auth-panel">
+      <h1>Create Startup Owner Account</h1>
+      <p>Fill in your basic information, then continue to your dashboard.</p>
+      <form id="register-form" class="form-grid">
+        <label>
+          Full Name
+          <input type="text" name="name" required placeholder="Ahmed Ali" />
+        </label>
+        <label>
+          Email Address
+          <input type="email" name="email" required placeholder="founder@startup.com" />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" required placeholder="********" />
+        </label>
+        <label>
+          Startup Name
+          <input type="text" name="startupName" required placeholder="Nova Labs" />
+        </label>
+        <label>
+          Category
+          <input type="text" name="category" required placeholder="FinTech" />
+        </label>
+        <button type="submit" class="btn">Create Account</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+

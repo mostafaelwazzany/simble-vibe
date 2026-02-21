@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketplace | Simple Vibe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="marketplace">
+  <header class="site-header container">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Simple Vibe" class="brand-logo" />
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="primary-nav" class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="marketplace.html" class="active">Marketplace</a>
+      <a href="login.html">Login</a>
+      <a href="register.html" class="btn btn-small">List Your Startup</a>
+    </nav>
+  </header>
+
+  <main class="container reveal">
+    <section class="section-head">
+      <h1>Available Startups</h1>
+      <p>All listed startups are admin-approved and ready for direct contact.</p>
+    </section>
+    <section id="marketplace-list" class="card-list"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
