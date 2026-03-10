@@ -481,7 +481,15 @@ function initStartupPublicPage() {
 function initRevealDelay() {
   const reveals = document.querySelectorAll(".reveal");
   reveals.forEach((el, i) => {
-    el.style.animationDelay = `${i * 0.08}s`;
+    el.style.animationDelay = `${i * 0.12}s`;
+  });
+
+  const staggers = document.querySelectorAll(".stagger");
+  staggers.forEach((container) => {
+    const children = Array.from(container.children);
+    children.forEach((child, i) => {
+      child.style.animationDelay = `${i * 0.1}s`;
+    });
   });
 }
 
